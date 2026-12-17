@@ -14,7 +14,8 @@ Deploy: every push to `main` publishes `site/` to GitHub Pages through `.github/
 | `site/index.html` | Landing page: mission, values, Cinderbox "first up" |
 | `site/cinderbox/index.html` | Cinderbox product page |
 | `site/cinderbox/privacy/`, `site/cinderbox/trust/`, `site/cinderbox/legal.css` | Privacy policy and trust page. The Cinderbox app links to these exact URLs (`src/links.js`), so never move them. Each claim must match what the app does today |
-| `site/assets/`, `site/brand/`, `site/favicon.svg` | Circuit phoenix mark |
+| `site/style.css` | Shared styles and font faces for `/` and `/cinderbox/`; page-only rules stay inline |
+| `site/assets/`, `site/brand/`, `site/favicon.svg` | Circuit phoenix mark; `assets/fonts/` holds the self-hosted fonts |
 | `DEPLOY.md` | One-time Pages and DNS setup |
 
 ## Mission test (higher wins a conflict)
@@ -30,7 +31,7 @@ Deploy: every push to `main` publishes `site/` to GitHub Pages through `.github/
 - Keep the project copy at `ashwire/ashwire.ai/index.html` in step when `site/index.html` changes.
 
 ## Copy
-- Never use Stephen's real name. Credit only "Datahead". No founder quote, no profile box.
+- The founder section on `/` is intended. Leave its wording alone unless Stephen approves the change first (set 2026-12-17). Elsewhere, credit only "Datahead".
 - Mission first, plain and human. Avoid forced phoenix, fire or forge wording and robotic phrasing; the phoenix is the logo and how Ashwire builds, not a story.
 - Ashwire builds many kinds of apps. Cinderbox is first, not the only one, and the site is not privacy-only.
 - Never say "only app", "firewall", "hardware-locked" or "anonymous" about Cinderbox until each is true (set 2026-10-27).
@@ -38,7 +39,7 @@ Deploy: every push to `main` publishes `site/` to GitHub Pages through `.github/
 - Every claim must be true today. Say what exists, not what is planned.
 
 ## Brand
-Ground `#14121A`, ember `#FF5A2C`, flare `#FF2E88`, wire `#2DE2E6`, smoke `#8E8A9C`. Fonts: Chakra Petch (display), IBM Plex Sans (body), IBM Plex Mono (labels). Loaded from Google Fonts; that is the only outside request the pages make.
+Ground `#14121A`, ember `#FF5A2C`, flare `#FF2E88`, wire `#2DE2E6`, smoke `#8E8A9C`. Fonts on `/` and `/cinderbox/`: Space Grotesk (display) and IBM Plex Sans (body), self-hosted as woff2 in `site/assets/fonts/` (OFL licenses beside them) and declared in the shared `site/style.css`; those pages make no outside requests. The privacy and trust pages still load Chakra Petch, IBM Plex Sans and IBM Plex Mono from Google Fonts.
 
 ## Testing
 Open the page in a browser at phone and desktop width before committing. Click every link. Check the SVG renders. There is no automated suite.
