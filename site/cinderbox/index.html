@@ -22,6 +22,16 @@ footer{gap:22px;flex-wrap:wrap}
 @media(max-width:680px){nav .contact{display:block}.steps article+article{margin-top:22px}}
 @media(max-width:375px){.box{width:44px;top:48px}}
 .product .sub{font:700 clamp(28px,3vw,42px)/1.04 G;letter-spacing:-.055em;color:#f2eff7;margin:0;max-width:none}
+.pill{display:inline-flex;align-items:center;gap:8px;border:1px solid #2de2e6;color:#2de2e6;border-radius:999px;padding:4px 12px;font:12px monospace;text-transform:uppercase;letter-spacing:.12em}
+.pill:before{content:'';width:7px;height:7px;border-radius:50%;background:#2de2e6}
+.source{display:inline-flex;align-items:center;gap:8px;font:12px monospace;letter-spacing:.08em;color:#bcb9c8;border:1px solid var(--line);border-radius:6px;padding:5px 10px;background:#1c1924}
+.source:before{content:'';width:7px;height:7px;border-radius:50%;background:var(--orange)}
+.message{border:1px solid var(--line);border-radius:10px;background:#14121a;margin-top:14px;overflow:hidden}
+.message-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;padding:10px 14px;border-bottom:1px solid var(--line);font:12px monospace;color:#8e8a9c;letter-spacing:.06em;white-space:nowrap}
+.message p{margin:0;padding:14px;color:#f2eff7}
+.badge{border-radius:999px;padding:3px 10px;background:rgba(255,112,70,.12);color:#ff8c69;font:11px monospace;text-transform:uppercase;letter-spacing:.1em}
+.step-n{display:block;font:700 44px/1 G;letter-spacing:-.04em;color:transparent;-webkit-text-stroke:1px #625d6d;margin-bottom:14px}
+#brief{background:linear-gradient(180deg,#191620,transparent 85%);margin:0 -4.35%;padding-left:4.35%;padding-right:4.35%}
 </style><body>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -62,19 +72,18 @@ footer{gap:22px;flex-wrap:wrap}
       </svg></div>
 <section id="how"><h2>How it works</h2>
 <div class=steps>
-<article><div class=label>After a call</div><h3>Start with a note</h3><p>Share a message or dictate a recap. Capture what the buyer actually said, including the conditions behind a budget or a deadline.</p></article>
-<article><div class=label>When plans change</div><h3>Keep the latest terms</h3><p>A buyer raises their limit for one kind of home. Keep the exception tied to the original note so it doesn’t become their budget for every property.</p></article>
-<article><div class=label>When a home comes up</div><h3>Decide who to call</h3><p>See why a listing or a private lead might fit. Review the source, check what’s missing and choose whether to contact the buyer or ask the listing agent first.</p></article>
+<article><span class=step-n aria-hidden=true>01</span><div class=label>After a call</div><h3>Start with a note</h3><p>Share a message or dictate a recap. Capture what the buyer actually said, including the conditions behind a budget or a deadline.</p></article>
+<article><span class=step-n aria-hidden=true>02</span><div class=label>When plans change</div><h3>Keep the latest terms</h3><p>A buyer raises their limit for one kind of home. Keep the exception tied to the original note so it doesn’t become their budget for every property.</p></article>
+<article><span class=step-n aria-hidden=true>03</span><div class=label>When a home comes up</div><h3>Decide who to call</h3><p>See why a listing or a private lead might fit. Review the source, check what’s missing and choose whether to contact the buyer or ask the listing agent first.</p></article>
 </div></section>
 <section id=brief><div class=label>Example property brief</div>
 <div class=grid><div><h2>Is $3.8 million over budget?</h2>
 <p>Your buyer set a $3.5 million limit. A week later, they added one exception. Now a $3.8 million waterfront home has come up.</p>
-<blockquote>“We’d go up to $4 million if we can keep the boat at the house. Otherwise, let’s stay under $3.5 million.”</blockquote><p>Buyer call · March 12</p></div>
-<div class=case><div class=label>Possible match</div><h3>Check the dock first</h3>
+<blockquote>“We’d go up to $4 million if we can keep the boat at the house. Otherwise, let’s stay under $3.5 million.”</blockquote><span class=source>Source: buyer call · March 12</span></div>
+<div class=case><span class=pill>Possible match</span><h3>Check the dock first</h3>
 <p>The listing mentions a private dock. It doesn’t give the usable length or water depth. Until you know the boat fits, the buyer’s higher budget is conditional.</p>
 <hr style="border:0;border-top:1px solid var(--line);margin:26px 0">
-<div class=label>Draft for the listing agent</div><p>“Could you confirm the usable dock length and water depth at low tide?”</p>
-<small>The buyer’s name and budget stay out of the draft.</small></div></div></section>
+<div class=label>Draft for the listing agent</div><div class=message><div class=message-head><span>To: listing agent</span><span class=badge>Name &amp; budget omitted</span></div><p>“Could you confirm the usable dock length and water depth at low tide?”</p></div></div></div></section>
 <section id=principle><div><div class=label>Our approach</div><h2>What stays with you</h2></div><div>
 <p>If you switch AI providers, you should be able to take your clients’ preferences, your notes and the reasons behind past decisions with you.</p>
 <p>That’s a design goal for Cinderbox. So is limiting what each AI service receives. A question about a dock can be answered without sharing your buyer’s name or what they’re willing to spend.</p>
