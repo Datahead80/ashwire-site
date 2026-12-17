@@ -39,4 +39,6 @@ footer a:last-child{color:#cbc6d6}
 @media(max-width:680px){.case{margin-top:32px;padding:22px}}
 @media(max-width:480px){nav .contact{display:none}}
 @media(max-width:360px){.brand{font-size:14px;gap:2px}.brand svg{width:28px}}
+.case a,#principle a,.links a{text-decoration:underline;text-decoration-color:#625d6d;text-underline-offset:5px;text-decoration-thickness:1px;transition:color .15s,text-decoration-color .15s}
+.case a:hover,#principle a:hover,.links a:hover{text-decoration-color:var(--orange)}
 :focus-visible{outline:2px solid #2de2e6;outline-offset:3px}
