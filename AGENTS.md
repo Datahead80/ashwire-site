@@ -31,7 +31,7 @@ Deploy: every push to `main` publishes `site/` to GitHub Pages through `.github/
 - Keep the project copy at `ashwire/ashwire.ai/index.html` in step when `site/index.html` changes.
 
 ## Copy
-- Never use Stephen's real name. Credit only "Datahead". No founder quote, no profile box.
+- The founder section on `/` is intended. Leave its wording alone unless Stephen approves the change first (set 2026-12-17). Elsewhere, credit only "Datahead".
 - Mission first, plain and human. Avoid forced phoenix, fire or forge wording and robotic phrasing; the phoenix is the logo and how Ashwire builds, not a story.
 - Ashwire builds many kinds of apps. Cinderbox is first, not the only one, and the site is not privacy-only.
 - Never say "only app", "firewall", "hardware-locked" or "anonymous" about Cinderbox until each is true (set 2026-10-27).
