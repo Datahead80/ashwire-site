@@ -13,7 +13,7 @@ Deploy: every push to `main` publishes `site/` to GitHub Pages through `.github/
 | --- | --- |
 | `site/index.html` | Landing page: mission, values, Cinderbox "first up" |
 | `site/cinderbox/index.html` | Cinderbox product page |
-| `site/cinderbox/privacy/`, `site/cinderbox/trust/`, `site/cinderbox/legal.css` | Privacy policy and trust page. The Cinderbox app links to these exact URLs (`src/links.js`), so never move them. Each claim must match what the app does today |
+| `site/cinderbox/privacy/`, `site/cinderbox/trust/`, `site/cinderbox/legal.css` | Privacy policy and trust page for the real estate app (Stephen's call, 2026-12-17). The personal Android app also links to these exact URLs (`src/links.js`), so never move them. Each claim must match what the app does today; check the cinderbox-pro code |
 | `site/style.css` | Shared styles and font faces for `/` and `/cinderbox/`; page-only rules stay inline |
 | `site/assets/`, `site/brand/`, `site/favicon.svg` | Circuit phoenix mark; `assets/fonts/` holds the self-hosted fonts |
 | `DEPLOY.md` | One-time Pages and DNS setup |
@@ -39,7 +39,7 @@ Deploy: every push to `main` publishes `site/` to GitHub Pages through `.github/
 - Every claim must be true today. Say what exists, not what is planned.
 
 ## Brand
-Ground `#14121A`, ember `#FF5A2C`, flare `#FF2E88`, wire `#2DE2E6`, smoke `#8E8A9C`. Fonts on `/` and `/cinderbox/`: Space Grotesk (display) and IBM Plex Sans (body), self-hosted as woff2 in `site/assets/fonts/` (OFL licenses beside them) and declared in the shared `site/style.css`; those pages make no outside requests. The privacy and trust pages still load Chakra Petch, IBM Plex Sans and IBM Plex Mono from Google Fonts.
+Ground `#14121A`, ember `#FF5A2C`, flare `#FF2E88`, wire `#2DE2E6`, smoke `#8E8A9C`. Fonts on every page: Space Grotesk (display) and IBM Plex Sans (body), self-hosted as woff2 in `site/assets/fonts/` (OFL licenses beside them) and declared in the shared `site/style.css`; the pages make no outside requests.
 
 ## Testing
 Open the page in a browser at phone and desktop width before committing. Click every link. Check the SVG renders. There is no automated suite.
