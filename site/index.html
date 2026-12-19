@@ -1,4 +1,4 @@
-<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1"><link rel="icon" href="/favicon.svg"><meta name="description" content="Ashwire Labs explores how AI can build a working knowledge of your business from everyday conversations and decisions. Cinderbox brings that idea to real estate."><title>Ashwire Labs — Independent AI product lab</title><link rel="canonical" href="https://ashwire.ai/"><meta name="theme-color" content="#14121A"><meta property="og:type" content="website"><meta property="og:site_name" content="Ashwire Labs"><meta property="og:url" content="https://ashwire.ai/"><meta property="og:title" content="Ashwire Labs — Independent AI product lab"><meta property="og:description" content="Ashwire Labs explores how AI can build a working knowledge of your business from everyday conversations and decisions. Cinderbox brings that idea to real estate."><link rel="preload" href="/assets/fonts/ibm-plex-sans.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/assets/fonts/space-grotesk-bold.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="/style.css">
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1"><link rel="icon" href="/favicon.svg"><meta name="description" content="Ashwire Labs explores how AI can adapt to the way businesses work, starting with Cinderbox for real estate advisors."><title>Ashwire Labs — Independent AI product lab</title><link rel="canonical" href="https://ashwire.ai/"><meta name="theme-color" content="#14121A"><meta property="og:type" content="website"><meta property="og:site_name" content="Ashwire Labs"><meta property="og:url" content="https://ashwire.ai/"><meta property="og:title" content="Ashwire Labs — Independent AI product lab"><meta property="og:description" content="Ashwire Labs explores how AI can adapt to the way businesses work, starting with Cinderbox for real estate advisors."><link rel="preload" href="/assets/fonts/ibm-plex-sans.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/assets/fonts/space-grotesk-bold.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="/style.css">
 <style>
 .contact span{margin-left:12px}
 .hero{position:relative;display:flex;align-items:center;padding:clamp(80px,8vw,130px) 0;isolation:isolate}
@@ -6,11 +6,18 @@
 .intro p{font-size:clamp(18px,1.52vw,22px);max-width:490px;width:90%;margin:28px 0 36px}
 canvas{height:auto;position:absolute;right:-6%;width:58%;aspect-ratio:1;z-index:-1;pointer-events:none}
 .intro .label{margin-bottom:29px}
-#approach{display:grid;grid-template-columns:40% 1fr}
-#approach p:first-child{margin-top:0}
-#approach p{font-size:21px}
-@media(max-width:860px){.intro p{font-size:17px}#approach{display:block}#approach h2{margin-bottom:28px}}
-@media(max-width:680px){.hero{display:block;padding:54px 0 0}.intro,.intro p{width:100%}.intro p{margin:21px 0 26px;font-size:18px}.intro .label{font-size:10px;margin-bottom:20px}canvas{display:block;position:relative;width:108%;right:4%;margin:-12px 0 -4px}#approach p{font-size:18px}}
+.intro p:first-of-type{color:inherit;margin-bottom:0}
+.intro p+p{margin-top:16px}
+.essay{display:grid;grid-template-columns:40% 1fr;align-items:start}
+.essay h2{max-width:10.5ch;text-wrap:balance}
+.essay h3{font-size:clamp(26px,2.2vw,34px);margin:44px 0 0;line-height:1.15;text-wrap:balance}
+.essay div>:first-child{margin-top:0}
+.essay p{font-size:21px;margin:16px 0 0}
+.essay .emphasis,#founder .emphasis{font:700 clamp(22px,1.83vw,28px)/1.32 G;color:inherit;letter-spacing:-.025em;text-wrap:pretty}
+.essay .emphasis{margin-top:24px}
+@media(min-width:861px){#approach h2{position:sticky;top:48px}}
+@media(max-width:860px){.intro p{font-size:17px}.essay{display:block}.essay h2{margin-bottom:28px;max-width:none}.essay p{font-size:18px}.essay h3{margin-top:36px}}
+@media(max-width:680px){.hero{display:block;padding:54px 0 0}.intro,.intro p{width:100%}.intro p{margin:21px 0 26px;font-size:18px}.intro .label{font-size:10px;margin-bottom:20px}canvas{display:block;position:relative;width:108%;right:4%;margin:-12px 0 -4px}}
 #founder{display:grid;grid-template-columns:40% 1fr;background:linear-gradient(110deg,#211b24,transparent 61%);padding:clamp(32px,5vw,74px) 4%;margin:0 -4.35%;border-top:1px solid #44353b}
 #founder h2{font-size:clamp(32px,3vw,46px);margin:17px 0 8px}
 #founder p{font-size:21px;margin:0 0 20px}
@@ -45,28 +52,53 @@ canvas{height:auto;position:absolute;right:-6%;width:58%;aspect-ratio:1;z-index:
 </svg>
 <div class=wrap id=top><header><a class=brand href="#top"><svg aria-hidden=true><use href="#phoenix"/></svg>ASHWIRE<span>/</span>LABS</a><nav><a class=product-link href="/cinderbox/">Cinderbox</a><a href="#approach">Approach</a><a href="#founder">Founder</a><a class=contact href="mailto:datahead@ashwire.ai">Get in touch<span>↗</span></a></nav></header>
 <main><div class=hero><div class=intro><div class=label>Independent AI product lab</div><h1>What could<br>one person<br>accomplish<span>?</span></h1>
-<p>We’re building AI that learns how your business works from the conversations you have and the decisions you make. You decide what it remembers.</p><a class=button href="/cinderbox/">Explore Cinderbox <b>→</b></a></div><canvas width=1280 height=1280 aria-hidden=true></canvas></div>
+<p>Businesses have spent decades adapting the way they work to accommodate technology. We’re exploring what happens when technology can adapt to the way businesses work.</p>
+<p>At Ashwire Labs, we’re building AI that helps people accomplish more with the information, tools and experience they already have.</p><a class=button href="/cinderbox/">Explore Cinderbox <b>→</b></a></div><canvas width=1280 height=1280 aria-hidden=true></canvas></div>
 <section id=work aria-labelledby="product-name">
 <div class=label>Real estate AI · In development</div>
 <h2 id="product-name" style="margin-top:16px"><a href="/cinderbox/">Cinderbox</a></h2>
 <div class=grid>
-<div><p style="margin-top:0">A buyer changes their mind on a call. A seller mentions they might move. Cinderbox is our first product, built around a question real estate agents face every day. When a property comes up, who should hear about it, and why?</p>
+<div><p style="margin-top:0">A buyer changes their mind during a conversation. A seller mentions they might consider moving. A property becomes available three months later.</p>
+<p>Somewhere in those conversations is an opportunity that would be easy to miss.</p>
+<p>Cinderbox is our first product. We’re exploring how AI can connect what a real estate advisor knows about their clients with what’s happening in the market, without asking them to maintain another system to make it possible.</p>
 </div>
 <div class=case><div class=label>Example property brief</div>
 <h3>Which buyers should see this home?</h3>
-<p>A buyer has two budgets. Which one applies depends on whether their boat will fit at the dock. See how one detail changes the next call.</p>
+<p>A buyer has two budgets. Which one applies depends on whether their boat will fit at the dock. One detail changes the entire recommendation.</p>
 <a href="/cinderbox/#brief">See the property brief <span>↗</span></a></div>
 </div></section>
-<section id=approach><h2>Our approach</h2><div>
-<p>Most software asks you to organize your business before it can help. We start with a conversation, a note after a meeting or a decision you’ve already made.</p>
-<p>Over time, those details can become a working record of who matters, what you agreed to and why a decision changed. When the evidence is thin, the software should ask. When you correct it, that correction should carry forward.</p>
-<p>We want one person to have that kind of support without hiring a team to set up and maintain it. And if you switch AI providers, the knowledge you’ve built should go with you.</p>
+<section id=approach class=essay><h2>Our approach</h2><div>
+<h3>Start with the outcome.</h3>
+<p>Before deciding what technology to build, we ask what someone is trying to accomplish.</p>
+<p>What information would change their decision? What already exists that could help? Which steps are necessary, and which have simply become part of the way things are done?</p>
+<p>The answers should determine how the system works.</p>
+<h3>Make sense of what’s already there.</h3>
+<p>Businesses have accumulated extraordinary amounts of information. Making that information useful often requires people to organize, reconcile, validate and maintain it across multiple systems.</p>
+<p>We believe AI should take on more of that responsibility.</p>
+<p>The information that matters depends on the question being asked. An intelligent system should be able to find it, understand the circumstances surrounding it, recognize what it doesn’t know and determine when something needs to be verified.</p>
+<h3>Reconsider the work itself.</h3>
+<p>Introducing AI into an existing process is an opportunity to question why that process exists.</p>
+<p>Some systems are worth keeping. Some are worth rebuilding. Some steps may no longer serve a purpose.</p>
+<p class=emphasis>Automating an unnecessary process simply makes waste happen faster.</p>
+<h3>Keep the business in control.</h3>
+<p>Your understanding of your customers, your experience and the decisions you’ve made over the years belong to your business.</p>
+<p>You should be able to change AI providers without losing that knowledge. You should decide what information is shared, what your software can do on your behalf and where human judgment is required.</p>
+<p>As AI takes on more responsibility, you should also be able to verify that it did what you intended.</p>
+</div></section>
+<section id=outcomes class=essay><h2>How we’ll know it’s working</h2><div>
+<p>Did someone discover an opportunity they would have missed? Make a better decision? Avoid a mistake? Spend more time with a customer?</p>
+<p>And how much work did it take to make that possible?</p>
+<p>We believe the cost of implementing, operating and maintaining AI belongs in the same conversation as the value it creates.</p>
+<p class=emphasis>If it takes an entire team to make one person more productive, there’s still work to do.</p>
 </div></section>
 <section id="founder" aria-labelledby="name">
 <div><div class="label">Founder, Ashwire Labs</div><h2 id="name">Stephen Pulley</h2></div>
-<div><p>I’ve spent years helping large organizations put technology to work. The part that interests me most is what happens after a system goes live. Someone has to keep it useful as the business changes.</p>
-<p>I started Ashwire Labs to see how much of that work AI could take on for one person. Could a short note after a call be enough to change what your software recommends a month later?</p>
-<p>That’s the test I keep coming back to with Cinderbox.</p>
+<div><p>I’ve spent much of my career helping large organizations evaluate, implement and adopt technology. I’ve seen what it can accomplish, and I’ve seen how much work goes into keeping it useful.</p>
+<p>The more time I spent in that world, the more I found myself questioning how much of the complexity we’d come to accept was actually necessary.</p>
+<p>With AI, we have an opportunity to revisit some of those assumptions. We can reconsider how information is organized, how decisions are made, how work gets done and how much technology a business really needs to operate effectively.</p>
+<p>I started Ashwire Labs to explore those questions by building products and putting them to the test.</p>
+<p>I keep coming back to one question.</p>
+<p class=emphasis>What could one person accomplish if they had access to capabilities that once required an entire organization?</p>
 <div class="links"><a href="https://www.linkedin.com/in/spulley/">LinkedIn <span>↗</span></a><a href="mailto:datahead@ashwire.ai">Get in touch <span>↗</span></a></div></div>
 </section></main>
 <footer><a href="#top">Ashwire Labs ↑</a><a href="mailto:datahead@ashwire.ai">datahead@ashwire.ai ↗</a></footer></div>
